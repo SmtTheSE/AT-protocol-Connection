@@ -1,0 +1,32 @@
+{
+  "name": "atproto-usage-example",
+  "version": "1.0.0",
+  "description": "Reference examples for AT Protocol development using the @atproto/api SDK. Covers authentication, posting, feed reading, profile management, RichText facets, and moderation.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "demo:auth": "tsx src/index.ts --demo auth",
+    "demo:post": "tsx src/index.ts --demo post",
+    "demo:feed": "tsx src/index.ts --demo feed",
+    "demo:profile": "tsx src/index.ts --demo profile",
+    "demo:richtext": "tsx src/index.ts --demo richtext",
+    "demo:moderation": "tsx src/index.ts --demo=moderation",
+    "demo:all": "tsx src/index.ts --demo=all",
+    "ui": "npm run dev --prefix ui",
+    "ui:build": "npm run build --prefix ui"
+  },
+  "keywords": ["atproto", "bluesky", "demo", "example", "authenticated-transfer-protocol"],
+  "license": "CC0-1.0",
+  "dependencies": {
+    "@atproto/api": "^0.20.25",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "@types/node": "^22.13.0"
+  }
+}
